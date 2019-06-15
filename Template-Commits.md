@@ -19,8 +19,8 @@
     * :arrow_up: `:arrow_up:` quando retirar dependências
     * :arrow_down: `:arrow_down:` quando atualizar dependências
     * :construction: `:construction:` trabalho em progresso
-    * :new: `:new:` quando adicionar funcionalidade
-    * :heavy_minus_sign: `:heavy_minus_sign:` quando ao remover funcionalidade
+    * :heavy_plus_sign: `:heavy_plus_sign:` quando adicionar funcionalidade
+    * :x: `:x:` quando ao remover funcionalidade
     * :twisted_rightwards_arrows: `:twisted_rightwards_arrows:` Quando modificar funcionalidade (refatorar código)
     * :speaker: `:mute:` quando adicionar logging
     * :facepunch: `:facepunch:`quando resolver conflitos do git
