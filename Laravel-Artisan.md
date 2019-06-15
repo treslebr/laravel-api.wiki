@@ -6,7 +6,7 @@
 
 `php artisan migration`
 
-**Rodar Migration desfazendo tabelas **
+**Rodar Migration desfazendo tabelas**
 
 Exemplo: O usuário quer criar 3 tabelas, com isso ele executou `php artisan migrate` ocorreu algum erro e mesmo assim o laravel criou 2 tabelas. 
 Depois que consertar o erro é interessante executar:
