@@ -8,8 +8,7 @@
 
 **Rodar Migration desfazendo tabelas**
 
-Exemplo: O usuário quer criar 3 tabelas, com isso ele executou `php artisan migrate` ocorreu algum erro e mesmo assim o laravel criou 2 tabelas. 
-Depois que consertar o erro é interessante executar:
+Apaga tudo que já foi feito nas outras tabelas e cria novamente.
 
 `php artisan migration:fresh`
 
