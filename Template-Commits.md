@@ -8,7 +8,7 @@
     * :art: `:art:` quando melhorar o formato, estrutura do código ou estrutura de diretório
     * :racehorse: `:racehorse:` quando melhorar o desempenho
     * :memo: `:memo:` quando escrever documentação/comentários em código
-    * :penguin: `:penguin:` quando consertar algo no Linux
+    * :penguin: `:penguin:` Gerar dados (código) ou arquivos através de algum comando no terminal.
     * :apple: `:apple:` quando consertar algo no Mac OS
     * :checkered_flag: `:checkered_flag:` quando consertar algo no Windows
     * :bug: `:bug:` quando consertar um bug
