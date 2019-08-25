@@ -6,6 +6,10 @@
 
 `php artisan migration`
 
+** Passport**
+
+`php artisan passport:install`
+
 **Rodar Migration desfazendo tabelas**
 
 Apaga tudo que já foi feito nas outras tabelas e cria novamente.
