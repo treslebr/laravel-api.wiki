@@ -14,7 +14,7 @@
 
 Apaga tudo que já foi feito nas outras tabelas e cria novamente.
 
-`php artisan migration:fresh`
+`php artisan migrate:fresh`
 
 Pois dessa forma ele desfaz as 2 tabelas e cria as 3 do zero.
 
