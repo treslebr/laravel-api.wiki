@@ -26,3 +26,7 @@ Pois dessa forma ele desfaz as 2 tabelas e cria as 3 do zero.
 **Criar migration para atualizar tabela**
 
 `php artisan make:migration add_image_table_users --table=users --path=tresle/Product/Migrations`
+
+** Resetar o banco de dados **
+
+`php artisan migrate:fresh && php artisan db:seed && php artisan passport:install`
